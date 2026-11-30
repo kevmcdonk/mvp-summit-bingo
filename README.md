@@ -1,5 +1,5 @@
-# mvp-summit-bingo
-Web app for MVPs to track all those common phrases we hear over the week. Who will get bingo first
+# ESPC Bingo
+Web app for ESPC attendees to track all those common phrases we hear over the week. Who will get bingo first
 
 ## Setup
 

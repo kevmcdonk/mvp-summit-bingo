@@ -1,6 +1,6 @@
-# Agents Guide: MVP Summit Bingo (Next.js + TypeScript + Cosmos DB)
+# Agents Guide: ESPC Bingo (Next.js + TypeScript + Cosmos DB)
 
-This document defines the implementation blueprint for building the MVP Summit Bingo web app.
+This document defines the implementation blueprint for building the ESPC Bingo web app.
 
 ## Project Goal
 Build a Next.js web app where authenticated users mark phrases on a personal 5x5 bingo card. Progress is stored in Cosmos DB, and milestone events display high-impact UI feedback:
