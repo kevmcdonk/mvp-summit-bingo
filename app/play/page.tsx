@@ -167,7 +167,7 @@ export default function PlayPage() {
       {/* Header */}
       <header className="bg-white shadow-sm sticky top-0 z-30">
         <div className="max-w-4xl mx-auto px-4 py-3 flex items-center justify-between">
-          <h1 className="text-2xl font-black text-gray-900 tracking-tight">🎯 MVP Summit Bingo</h1>
+          <h1 className="text-2xl font-black text-gray-900 tracking-tight">🎯 ESPC Bingo</h1>
           <div className="flex items-center gap-3">
             <a href="/phrases" className="text-sm text-blue-600 hover:underline font-medium">Phrases</a>
             <a href="/guess" className="text-sm text-blue-600 hover:underline font-medium">Guess</a>
